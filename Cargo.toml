@@ -1,6 +1,0 @@
-﻿[package]
-name = "replix-lens"
-version = "1.0.0"
-edition = "2021"
-
-[dependencies]
